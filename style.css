@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Electrolize&family=Orbitron:wght@400..900&display=swap');
+
+
+/* 
+
+.orbitron-<uniquifier> {
+  font-family: "Orbitron", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+} 
+
+.electrolize-regular {
+  font-family: "Electrolize", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+*/
+
+body {
+    background-color: rgb(0, 0, 0);
+    overflow-x: hidden;
+}
+
+.nav-list {   font-family: "Electrolize", sans-serif; }
+
+
+/* ---------Navbar---------- */
+
+.links a {
+    text-decoration: none;
+    color: #b1b1ab;
+    position: relative;
+    z-index: 1;
+}
+
+.links a::before {
+    content: '';
+    /*always remember*/
+    width: 0;
+    height: 3px;
+    background-color: rgb(207, 108, 51);
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    z-index: 4;
+    transition: width 0.3s ease-in-out;
+}
+
+.links a:hover::before {
+    width: 100%;
+}
+
+
+/* ----HERO-SECTION------ */
+.hero-section {
+    min-height: 100dvh;
+    font-family: "Orbitron", sans-serif;
+}
+
+.welcome-text h1 {
+    color: gainsboro;
+}
+
+.welcome-text>h2, .welcome-text>h4 {
+    color: lightgray;
+    opacity: 0.5;
+}
+
+.circled-image {
+    width: 80%;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    background-image: url(./Images/768a765c07ed482498a6bc75f72e8a40.jpg);
+    background-position: bottom;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+
+
+/* -----------Tech Stack---------- */
+.tech-stack>h2 {font-family: "Electrolize", sans-serif;}
+
+.stack-card {
+    padding: 1rem;
+    text-transform: capitalize;
+    font-size: 0.7rem;
+    background-color: rgb(48, 40, 40);
+    border-radius: 20px;
+    max-width: 450px;
+}
+
+.stack-card>h4 {
+    text-align: center;
+    color: aliceblue;
+    font-family: "Orbitron", sans-serif;
+}
+
+.stack-icon {
+    font-size: 2rem;
+}
+
+/* --------------Projects---------- */
+.project-heading, .contact-heading {font-family: "Electrolize", sans-serif;}
+
+.contact i {font-size: 2rem;}
+
+
+@media (min-width:992px) {
+    .hero-section {
+        background: linear-gradient(to right, rgb(0, 0, 0), rgb(0, 0, 0, 0.5)), url(./Images/768a765c07ed482498a6bc75f72e8a40.jpg);
+        background-size: cover, cover;
+        background-position: center, right 1px bottom -350px;
+        background-repeat: no-repeat, no-repeat;
+    }
+
+    .welcome-text {
+        height: 100vh;
+        text-transform: uppercase;
+    }
+    .welcome-text h1 {
+        color: wheat;
+        font-size: 8rem;
+    }
+
+    .welcome-text h2 {
+        font-size: 1.7rem;
+    }
+    
+}
