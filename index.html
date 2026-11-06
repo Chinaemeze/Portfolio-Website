@@ -1,126 +1,182 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Samuel Chinaemeze Victor — Frontend Developer / Software Engineer."
+    />
+    <meta name="theme-color" content="#08051F" />
+    <title>Samuel Chinaemeze Victor — Frontend Developer</title>
+    <link rel="icon" type="image/jpeg" href="Images/MAVERICK/image.jpg" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body class="bg-midnight text-soft-white antialiased">
+    <header class="site-header">
+      <a class="brand-mark" href="#home" aria-label="Samuel Chinaemeze Victor, home">
+        <img src="Images/MAVERICK/image.jpg" alt="" />
+        <span>SCV<span class="text-cyan">.</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#work"><span>01</span> Work</a>
+        <a href="#stack"><span>02</span> Stack</a>
+        <a href="#experience"><span>03</span> Experience</a>
+        <a href="#interests"><span>04</span> Interests</a>
+      </nav>
+      <a class="header-index mono" href="#work">PORTFOLIO / 2026</a>
+    </header>
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chinaemeze's Portfolio</title>
-    <link rel="icon" type="image/x-icon" href="Images/LOGO/logo-favicon.png">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-    <link rel="stylesheet" href="./style.css">
-
-</head>
-
-<body>
-    <!-- -----------NAVBAR------- -->
-    <nav class="row bg-dark sticky-top">
-        <div class="col-12 d-none d-md-block col-md-6 px-5 pt-2">
-            <a href="#"><img src="./Images/LOGO/logo-light-transparent.png" alt="Logo" width="40px"></a>
+    <main>
+      <section class="hero section-wrap" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow mono"><span class="status-dot"></span> AVAILABLE FOR SELECT PROJECTS / 2026</p>
+          <p class="hero-kicker mono">FRONTEND DEVELOPER <span>/</span> SOFTWARE ENGINEER</p>
+          <h1 id="hero-title">Samuel<br /><span>Chinaemeze</span><br />Victor<span class="text-cyan">.</span></h1>
+          <div class="hero-bottom">
+            <p class="hero-summary">
+              Building interactive, responsive, and user-friendly web interfaces using modern frontend technologies.
+            </p>
+            <a class="text-link mono" href="#work">EXPLORE SELECTED WORK <span aria-hidden="true">↘</span></a>
+          </div>
         </div>
-        <div class="col-12 col-md-6 d-flex justify-content-start justify-content-md-end align-items-center">
-            <ul class="nav-list lead">
-                <li class="d-inline-block links link-1 px-2"><a href="#hero-section">Home</a></li>
-                <li class="d-inline-block links link-2 px-2"><a href="#tech-stack">Skills</a></li>
-                <li class="d-inline-block links link-3 px-2"><a href="#projects">Projects</a></li>
-                <li class="d-inline-block links link-4 py-2"><a href="#contact">Contact</a></li>
+        <div class="hero-visual" aria-label="Maverick developer logo artwork">
+          <div class="visual-meta mono"><span>IDENTITY / 001</span><span>SCV—26</span></div>
+          <div class="visual-frame">
+            <img src="Images/MAVERICK/image.jpg" alt="Maverick developer mark in electric cyan" />
+            <span class="frame-cross frame-cross-top" aria-hidden="true"></span>
+            <span class="frame-cross frame-cross-bottom" aria-hidden="true"></span>
+          </div>
+          <div class="visual-caption mono"><span>INTERFACE DESIGN</span><span>01 — 04</span></div>
+        </div>
+        <a class="scroll-cue mono" href="#work"><span></span> SCROLL TO EXPLORE</a>
+      </section>
+
+      <section class="content-section section-wrap" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <p class="section-number mono">01 // WORKS</p>
+          <h2 id="work-title">Selected<br /><span>projects.</span></h2>
+          <p class="section-intro">A selection of responsive web experiences and interface work.</p>
+        </div>
+
+        <div class="project-list">
+          <article class="project-entry">
+            <div class="project-number mono">01</div>
+            <div class="project-content">
+              <div class="project-title-line">
+                <h3>Diwali Event Landing Page</h3>
+                <span class="project-type mono">EVENT / LANDING PAGE</span>
+              </div>
+              <p>Scroll-based animations, reusable UI sections, and high visual hierarchy.</p>
+              <p class="project-stack mono">BOOTSTRAP 5 <span>/</span> CUSTOM CSS <span>/</span> MOBILE-FIRST GRID</p>
+            </div>
+            <div class="project-links mono">
+              <a href="https://diwalimelbourne.netlify.app" target="_blank" rel="noopener noreferrer">LIVE SITE <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/Chinaemeze/Diwali-Website" target="_blank" rel="noopener noreferrer">SOURCE <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-entry">
+            <div class="project-number mono">02</div>
+            <div class="project-content">
+              <div class="project-title-line">
+                <h3>Camping Event Website</h3>
+                <span class="project-type mono">MULTI-PAGE / EVENT</span>
+              </div>
+              <p>Interconnected pages, cross-device responsiveness, and consistent navigation patterns.</p>
+              <p class="project-stack mono">HTML <span>/</span> CSS <span>/</span> BOOTSTRAP</p>
+            </div>
+            <div class="project-links mono">
+              <a href="https://bt5campsite.netlify.app" target="_blank" rel="noopener noreferrer">LIVE SITE <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/Chinaemeze/Camping-website" target="_blank" rel="noopener noreferrer">SOURCE <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-entry">
+            <div class="project-number mono">03</div>
+            <div class="project-content">
+              <div class="project-title-line">
+                <h3>Kids Can Code <span class="project-subtitle">(Educational Website Template)</span></h3>
+                <span class="project-type mono">EDUCATION / TEMPLATE</span>
+              </div>
+              <p>Beginner-friendly interfaces, accessible layout structure, and scalable reusable sections.</p>
+              <p class="project-stack mono">FRONTEND HTML <span>/</span> CSS <span>/</span> JS</p>
+            </div>
+            <div class="project-links mono">
+              <a href="https://kidscancodebt5.netlify.app" target="_blank" rel="noopener noreferrer">LIVE SITE <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/Chinaemeze/Kids-Can-Code" target="_blank" rel="noopener noreferrer">SOURCE <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section section-wrap stack-section" id="stack" aria-labelledby="stack-title">
+        <div class="section-heading">
+          <p class="section-number mono">02 // STACK</p>
+          <h2 id="stack-title">Tools for<br /><span>the build.</span></h2>
+        </div>
+        <div class="stack-content">
+          <div class="stack-group">
+            <p class="mono">LANGUAGES &amp; CORE TECH</p>
+            <ul class="stack-list">
+              <li>HTML5</li><li>CSS3</li><li>JavaScript (ES6+)</li><li>TypeScript</li><li>React.js</li><li>JSX</li>
             </ul>
+          </div>
+          <div class="stack-group">
+            <p class="mono">ENGINEERING CONCEPTS</p>
+            <ul class="stack-list">
+              <li>Responsive Web Design</li><li>DOM Manipulation</li><li>Event Handling</li><li>Event Delegation</li>
+            </ul>
+          </div>
+          <div class="stack-group">
+            <p class="mono">TOOLS</p>
+            <ul class="stack-list">
+              <li>Git</li><li>GitHub</li>
+            </ul>
+          </div>
         </div>
-    </nav>
+      </section>
 
-    <!-- ---------------Main Section----------- -->
-
-    <!-- -----HERO SECTION------ -->
-    <section class="hero-section" id="hero-section">
-        <div class="container-fluid hero-container">
-            <div class="row">
-                <div class="col-12 col-md-6 order-md-2 d-lg-none py-2 d-flex justify-content-center align-items-center">
-                    <div class="circled-image"></div>
-                </div>
-                <div
-                    class="col-12 col-md-6  order-md-1 d-flex flex-column justify-content-center align-items-center align-items-md-start  welcome-text">
-                    <h1>Welcome,</h1>
-                    <h2>to Samuel Chinaemeze's website</h2>
-                    <h4>— a frontend developer with an eye for structure and detail.</h4>
-                </div>
-            </div>
+      <section class="content-section section-wrap experience-section" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <p class="section-number mono">03 // EXPERIENCE</p>
+          <h2 id="experience-title">In practice.</h2>
         </div>
-    </section>
-
-    <!-- ---------Tech Stack------- -->
-    <section class="container tech-stack g-5 my-4" id="tech-stack">
-        <h2 class="text-center text-secondary">Tech-Stack</h2>
-        <div class="stack-cards row g-5 pt-5">
-            <div class="col-6 d-flex justify-content-center">
-                <div class="stack-card d-flex flex-column gap-3 justify-content-center align-items-center">
-                    <i class="stack-icon text-white bi bi-filetype-html"></i>
-                    <h4>heavy on semantics</h4>
-                </div>
-            </div>
-            <div class="col-6 d-flex justify-content-center">
-                <div class="stack-card d-flex flex-column gap-3 justify-content-center align-items-center">
-                    <i class="stack-icon text-white bi bi-css"></i>
-                    <h4>a Wiz at this point</h4>
-                </div>
-
-            </div>
-            <div class="col-6 d-flex justify-content-center">
-                <div class="stack-card d-flex flex-column gap-3 justify-content-center align-items-center">
-                    <i class="stack-icon text-white bi bi-javascript"></i>
-                    <h4>work in progress</h4>
-                </div>
-            </div>
-            <div class="col-6 d-flex justify-content-center">
-                <div class="stack-card d-flex flex-column gap-3 justify-content-center align-items-center">
-                    <i class="stack-icon text-white bi bi-bootstrap"></i>
-                    <h4>Makes Life Easier</h4>
-                </div>
-            </div>
+        <div class="experience-content">
+          <div class="experience-title">
+            <p class="mono">INDEPENDENT PRACTICE</p>
+            <h3>Freelance Frontend Developer</h3>
+          </div>
+          <ul class="experience-list">
+            <li>Developing and maintaining responsive websites and user interfaces.</li>
+            <li>Building interactive web experiences using HTML, CSS, and JavaScript.</li>
+            <li>Implementing frontend functionality and applying modern development practices.</li>
+          </ul>
         </div>
-    </section>
+      </section>
 
-    <!-- -----------Projects---------- -->
-    <section class="projects container" id="projects">
-        <h1 class="project-heading text-center text-secondary mb-4">Projects</h1>
-        <div class="project-card mb-3 bg-secondary bg-secondary-emphasis p-3 rounded-2 d-flex justify-content-between">
-            <h4 class="project-title">First website</h4>
-            <a href="https://github.com/Chinaemeze/first-website.git" class="btn btn-dark">View On Github</a>
+      <section class="content-section section-wrap interests-section" id="interests" aria-labelledby="interests-title">
+        <div class="section-heading">
+          <p class="section-number mono">04 // INTERESTS</p>
+          <h2 id="interests-title">Beyond<br /><span>the interface.</span></h2>
         </div>
-        <div class="project-card mb-3 bg-secondary bg-secondary-emphasis p-3 rounded-2 d-flex justify-content-between">
-            <h4 class="project-title">Sam-Marine website</h4>
-            <a href="https://github.com/Chinaemeze/Sam-Marine-Industrial-Website.git" class="btn btn-dark">View On
-                Github</a>
-        </div>
-        <div class="project-card mb-3 bg-secondary bg-secondary-emphasis p-3 rounded-2 d-flex justify-content-between">
-            <h4 class="project-title">Beautiful Hover Effect</h4>
-            <a href="https://github.com/Chinaemeze/hover-effect.git" class="btn btn-dark">View On Github</a>
-        </div>
-        <div class="project-card mb-3 bg-secondary bg-secondary-emphasis p-3 rounded-2 d-flex justify-content-between">
-            <h4 class="project-title">Background Generator</h4>
-            <a href="https://github.com/Chinaemeze/Background-generator.git" class="btn btn-dark">View On Github</a>
-        </div>
-    </section>
+        <ul class="interest-list">
+          <li>Frontend and Software Engineering</li>
+          <li>Web Application Development</li>
+          <li>Blockchain Development</li>
+          <li>Decentralized Applications (Web3)</li>
+          <li>Emerging Technologies</li>
+        </ul>
+      </section>
+    </main>
 
-
-    <!-- ----------CONTACT------------->
-    <section class="contact container my-5" id="contact">
-        <h1 class="contact-heading text-secondary mb-4 text-center">Want to reach out to me?</h1>
-        <div class="row">
-            <div class="col-4 d-flex justify-content-center  "><a href="mailto:chinaemezesamuel@gmail.com"
-                    class="contact-link"><i class="bi bi-envelope-at-fill"></i></a></div>
-            <div class="col-4 d-flex justify-content-center  "><a href="https://x.com/chinaemeze_"
-                    class="contact-link"><i class="bi bi-twitter-x"></i></a></div>
-            <div class="col-4 d-flex justify-content-center  "><a href="https://github.com/chinaemeze"
-                    class="contact-link"><i class="bi bi-github"></i></a></div>
-        </div>
-    </section>
-
-
-    <!-- -------Bootstrap js---------- -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-        crossorigin="anonymous"></script>
-</body>
-
+    <footer class="site-footer section-wrap mono">
+      <a class="brand-mark" href="#home" aria-label="Back to top">
+        <img src="Images/MAVERICK/image.jpg" alt="" />
+        <span>SCV<span class="text-cyan">.</span></span>
+      </a>
+      <span>END OF INDEX <span class="text-cyan">/</span> 2026</span>
+      <a href="#home">BACK TO TOP ↑</a>
+    </footer>
+  </body>
 </html>
